@@ -6,3 +6,4 @@
 
 - [多地点で前シーズン中の最深積雪深を計算したい](https://github.com/KeachMurakami/agrmesh/wiki/%E5%A4%9A%E5%9C%B0%E7%82%B9%E3%81%A7%E5%89%8D%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E4%B8%AD%E3%81%AE%E6%9C%80%E6%B7%B1%E7%A9%8D%E9%9B%AA%E6%B7%B1%E3%82%92%E8%A8%88%E7%AE%97%E3%81%97%E3%81%9F%E3%81%84)
 
+- [1 kmではなくて5 km程度の粗いメッシュでのデータダウンロードは可能か？ | できません](https://github.com/KeachMurakami/agrmesh/wiki/1-km%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%81%A65-km%E7%A8%8B%E5%BA%A6%E3%81%AE%E7%B2%97%E3%81%84%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5%E3%81%A7%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%AF%E5%8F%AF%E8%83%BD%E3%81%8B%EF%BC%9F)
